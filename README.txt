@@ -1,0 +1,1 @@
+PROMETEON GESTÃO 21.4.4 CORRIGIDA BLINDADA\n\nARQUIVOS\n- index.html\n- firestore.rules\n- .nojekyll\n- README.txt\n\nMUDANÇAS\n- correção de renderização do módulo de materiais\n- busca por código/nome com fallback seguro\n- proteção contra travamento por campo ausente\n- inicialização blindada com diagnóstico\n- base visual mantida\n
